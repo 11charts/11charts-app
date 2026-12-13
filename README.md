@@ -11,6 +11,9 @@ straight from the exchanges, free.
 This is the public repository: downloads info, docs links and release
 notes. The terminal itself is closed source.
 
+Built for traders who read the tape: footprint scalpers, delta watchers,
+and anyone tired of renting charts by the month.
+
 ![11Charts: footprint chart, clusters, CVD and DOM](https://raw.githubusercontent.com/11charts/11charts-app/main/screens/hero.png)
 
 ## Why we built it
@@ -69,6 +72,9 @@ The same builds also ship as GitHub releases on this repo, on the
 [releases page](https://github.com/11charts/11charts-app/releases).
 
 The runtime is bundled. No installer wizard, nothing to set up.
+
+Current build: v1.12.60 (December 2026). Watch this repo if you want to get
+pinged when a build ships.
 
 ## Documentation
 
