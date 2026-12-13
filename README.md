@@ -2,22 +2,18 @@
 
 # 11Charts
 
-**11Charts** is a free order flow terminal for crypto, available for Windows
-10/11 (64-bit) and macOS 13+ (Apple Silicon). It streams the full order flow —
-footprint charts, delta clusters, CVD, TPO profiles, big trades, liquidations,
-DOM and tick replay — from Bybit, Hyperliquid, Binance spot and Coinbase spot,
-and archives every tick to a local tape archive on the trader's own disk.
-
-This is our public repository. The terminal's source code is proprietary; this
-repository hosts product information, documentation links and release notes.
+This is the public repository of [11Charts](https://11charts.xyz), a free
+order flow terminal for crypto on Windows 10/11 (64-bit) and macOS 13+
+(Apple Silicon). The terminal's source is proprietary, so this repo carries
+download info, the exchange matrix and release notes rather than code.
 
 ## Download
 
-11Charts is free. Download the current build at
-**[11charts.xyz/download](https://11charts.xyz/download)**.
-The runtime is bundled — no installer, no Java installation required.
+Free, and free means free: no subscription, no data fee. Grab the current
+build at **[11charts.xyz/download](https://11charts.xyz/download)**. The
+runtime is bundled, so there's no installer and no Java to install.
 
-## Markets and data sources
+## Where the data comes from
 
 | Exchange | Markets | Data |
 | --- | --- | --- |
@@ -26,67 +22,38 @@ The runtime is bundled — no installer, no Java installation required.
 | Binance | Spot | Real-time public WebSocket and REST |
 | Coinbase | Spot | Real-time public WebSocket and REST |
 
-## Order flow and charts
+Feeds stream straight into the terminal, and every tick is recorded to a
+tape archive on your own disk.
 
-- **Footprint (FPBS)** — bid and ask volume at every price level inside the bar, stacked imbalances, unfinished auctions. [Docs](https://11charts.xyz/helpcenter/article/footprint-fpbs)
-- **Delta clusters** — the buy-versus-sell at every price, with imbalance highlighting. [Docs](https://11charts.xyz/helpcenter/article/delta-clusters)
-- **Delta bars** — bars built from delta instead of time; noise filtered by construction. [Docs](https://11charts.xyz/helpcenter/article/delta-bars)
-- **CVD** — cumulative volume delta as a pane or overlay, with a per-bar split strip. [Docs](https://11charts.xyz/helpcenter/article/cvd)
-- **Volume profile (CPL & CPR)** — composite volume profile panes beside the chart, multi-day structure. [Docs](https://11charts.xyz/helpcenter/article/volume-profile)
-- **TPO profiles & TPO Flow** — session letters, POC and value area, split profile. [Docs](https://11charts.xyz/helpcenter/article/tpo-profiles)
-- **Big Trades** — the market's big prints as bubbles, sized by notional, with months of history. [Docs](https://11charts.xyz/helpcenter/article/big-trades)
-- **Liquidations (Rekt)** — forced closures drawn on the chart where they fire. [Docs](https://11charts.xyz/helpcenter/article/liquidations-rekt)
-- **Open Interest** — live positioning beside the tape. [Docs](https://11charts.xyz/helpcenter/article/open-interest)
-- **Auto markers** — daily open/high/low/close, VWAP, POC, VAH/VAL, weekly and previous-day levels, drawn and synced across every view. [Docs](https://11charts.xyz/helpcenter/article/chart-settings)
-- **DOM ladder** — live depth of market, resting size on both sides. [Docs](https://11charts.xyz/helpcenter/article/dom-ladder)
-- **Candle types & periods** — classic candles, bid-ask bars, range and tick candles, every period family. [Docs](https://11charts.xyz/helpcenter/article/candle-types)
-- **VWAP** — volume-weighted average price with the full drawing suite. [Docs](https://11charts.xyz/helpcenter/article/vwap)
-- **Drawings** — Fibonacci, regression, profiles, text; magnet mode and full undo. [Docs](https://11charts.xyz/helpcenter/article/drawings)
-- **Trade-size ladder** — trades bucketed into size tiers; pick which tiers count as big. [Docs](https://11charts.xyz/helpcenter/article/trade-size-ladder)
+## What it does
 
-## Replay and research
+Footprint charts (bid×ask per level, stacked imbalances, unfinished
+auctions), delta clusters and delta bars, CVD, volume profile and TPO Flow,
+big-trade bubbles, liquidations, open interest, a DOM ladder, tick replay
+over your recorded sessions, and paper or live trading with brackets and
+SL/TP. Multi-chart workspaces, split panes, per-tab engines, session and
+time zone control, desk templates (.etp).
 
-- **Tick Replay** — re-run any archived session tick by tick, at any speed. [Docs](https://11charts.xyz/helpcenter/article/tick-replay)
-- **Replay from here** — right-click any candle and rebuild, then replay the recorded tape from that point.
-- **Local tape archive** — every tick of every session on your own disk, back to the first recorded day. [Docs](https://11charts.xyz/helpcenter/article/tape-archive)
-
-## Trading
-
-- **Trading panel** — paper and live orders against the live tape, brackets, SL/TP. [Docs](https://11charts.xyz/helpcenter/article/paper-trading-and-the-trading-panel)
-- **Trading execution** — order types, chart trading, Bybit global and EU (MiCA) spot. [Docs](https://11charts.xyz/helpcenter/article/trading-execution)
-- **Connection Manager** — Bybit, dxFeed and Rithmic (CME futures) in one place. [Docs](https://11charts.xyz/helpcenter/article/connection-manager)
-
-## Platform
-
-- **Workspaces, groups & panes** — multi-chart layouts, split panes, per-tab engines. [Docs](https://11charts.xyz/helpcenter/article/workspaces-and-panes)
-- **Sessions & time zones** — session profiles, per-chart display time zones. [Docs](https://11charts.xyz/helpcenter/article/sessions-and-timezones)
-- **Templates (.etp)** — save and export the whole desk: layout, settings, accounts. [Docs](https://11charts.xyz/helpcenter/article/templates-menu)
-
-## Documentation
-
-The full knowledge base lives at
-[11charts.xyz/helpcenter](https://11charts.xyz/helpcenter/):
-[getting started](https://11charts.xyz/helpcenter/article/getting-started),
-every indicator, the [tape archive](https://11charts.xyz/helpcenter/article/tape-archive),
-[trading execution](https://11charts.xyz/helpcenter/article/trading-execution)
-and [troubleshooting](https://11charts.xyz/helpcenter/article/troubleshooting).
+The full feature tour lives on the
+[profile README](https://github.com/11charts#readme) and in the
+[helpcenter](https://11charts.xyz/helpcenter/), which has a page for every
+feature, [keyboard shortcuts](https://11charts.xyz/helpcenter/article/keyboard-shortcuts)
+included.
 
 ## Support
 
-Built-in chat on the website (read by the developer) ·
+Chat widget on the website (lands in the developer's inbox) ·
 [support@11charts.xyz](mailto:support@11charts.xyz) ·
 [@11chart](https://x.com/11chart)
 
-## Roadmap
+## Release notes
 
-- CME futures through the built-in Rithmic connection — in development.
-- Stocks through dxFeed — planned on the same cycle.
-- Follow [11charts.xyz/whats-new](https://11charts.xyz/whats-new) for what ships.
+Everything shipped, per version: [11charts.xyz/whats-new](https://11charts.xyz/whats-new).
+The Rithmic (CME futures) leg is in development and tracked there.
 
 ---
 
-© 2026 11Charts. All rights reserved. The terminal is proprietary software;
-this repository hosts documentation and product information only.
+© 2026 11Charts. All rights reserved.
 
 Trading involves substantial risk of loss and is not suitable for every
-investor. Nothing in this repository constitutes financial advice.
+investor. Nothing here constitutes financial advice.
