@@ -149,6 +149,3 @@ all read and answered through
 © 2026 11Charts. All rights reserved. The terminal is proprietary
 software; this repository hosts product information, documentation links
 and release notes.
-
-Trading involves substantial risk of loss and is not suitable for every
-investor. Nothing here constitutes financial advice.
