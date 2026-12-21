@@ -1,4 +1,4 @@
-[![Release](https://img.shields.io/badge/release-v1.12.76-2ea44f)](https://github.com/11charts/11charts-app/releases)
+[![Release](https://img.shields.io/badge/release-v1.12.77-2ea44f)](https://github.com/11charts/11charts-app/releases)
 
 # 11Charts
 
