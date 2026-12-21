@@ -1,4 +1,4 @@
-[![Release](https://img.shields.io/badge/release-v1.12.60-2ea44f)](https://github.com/11charts/11charts-app/releases)
+[![Release](https://img.shields.io/badge/release-v1.12.76-2ea44f)](https://github.com/11charts/11charts-app/releases)
 
 # 11Charts
 
@@ -56,10 +56,29 @@ Each one has its own page in the [help center](https://11charts.xyz/helpcenter/)
 
 | Exchange | Markets | Data |
 | --- | --- | --- |
-| Bybit | Perpetuals, spot | Real-time public WebSocket and REST |
-| Hyperliquid | Perpetuals | Real-time public WebSocket |
-| Binance | Spot | Real-time public WebSocket and REST |
-| Coinbase | Spot | Real-time public WebSocket and REST |
+| Bybit | Perpetuals, spot | Real-time public feed |
+| Binance | Spot, USDT-M and COIN-M perpetuals | Real-time public feed |
+| OKX | Perpetuals, spot | Real-time public feed |
+| Bitget | Perpetuals, spot | Real-time public feed |
+| Kraken | Spot | Real-time public feed |
+| Coinbase | Spot | Real-time public feed |
+| Hyperliquid | Perpetuals | Real-time public feed |
+| Deribit | Perpetuals | Real-time public feed |
+| Gate | Perpetuals, spot | Real-time public feed |
+| MEXC | Perpetuals | Real-time public feed |
+| KuCoin | Perpetuals, spot | Real-time public feed |
+| BingX | Perpetuals | Real-time public feed |
+| Bitstamp | Spot | Real-time public feed |
+| Gemini | Spot | Real-time public feed |
+| Bitfinex | Spot | Real-time public feed |
+| Phemex | Perpetuals, spot | Real-time public feed |
+| HTX | Perpetuals, spot | Real-time public feed |
+| WhiteBit | Perpetuals, spot | Real-time public feed |
+| Lighter | Perpetuals | Real-time public feed |
+| Extended | Perpetuals | Real-time public feed |
+| Woo-X | Perpetuals, spot | Real-time public feed |
+
+21 exchanges and about 3,500 instruments. This list is the Windows build, v1.12.75 and later. The current macOS release covers Bybit, Binance, Coinbase and Hyperliquid.
 
 Rithmic for CME futures is in development.
 
