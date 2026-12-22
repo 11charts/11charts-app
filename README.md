@@ -4,7 +4,7 @@
 
 **Order flow charts for crypto, on Windows and Mac. Free.**
 
-Footprints, delta clusters, CVD, volume profile, TPO, a DOM ladder, big trades and liquidations. While a chart is open the app records the tape to your disk, so a session you have watched can be replayed later.
+Footprints, delta clusters, CVD, volume profile, TPO, a DOM ladder, big trades and liquidations. The tape is recorded around the clock on 11Charts' servers - every market, whether anyone is watching or not - so any session can be replayed later.
 
 We're a team of software engineers. We were paying monthly for this kind of software and didn't think it was worth the money, so we wrote our own and give it away.
 
@@ -19,7 +19,7 @@ Download from [11charts.xyz/download](https://11charts.xyz/download) or from [Re
 | Windows 10 or 11, 64-bit | `11Charts-win64.zip` |
 | macOS 13 or newer, Apple Silicon | `11Charts-arm64.dmg` |
 
-There is no Intel Mac build. You need 8 GB of RAM and a few gigabytes of disk for the tape archive, which grows for as long as you use the app. Java is bundled, there is nothing else to install.
+There is no Intel Mac build. You need 8 GB of RAM and a few gigabytes of disk for the app's local cache of the markets you open. Java is bundled, there is nothing else to install.
 
 The build is not signed, so expect a warning on both systems:
 
@@ -84,7 +84,7 @@ Rithmic for CME futures is in development.
 
 ## The tape archive
 
-11Charts writes every tick it receives to a folder on your disk: plain files, one per exchange, symbol and day, no database. Tick replay and the history that loads when you open a tab both read from it, and you can work from it with the network off.
+Every tick of every market the app lists is recorded on 11Charts' servers: plain files, one per exchange, symbol and day, no database, whether anyone is watching or not. The app downloads what it needs, keeps a local cache of the markets you open, and tick replay and the history that loads when you open a tab both read from it.
 
 It grows with every session. Months of heavy use get to tens of gigabytes, and old days can be deleted whenever you like.
 
